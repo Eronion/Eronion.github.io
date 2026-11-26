@@ -9,7 +9,7 @@ window.I18N = {
   it: {
     'html.lang': 'it',
     'meta.title': 'Brandon Willy Viglianisi — ML & AI Engineer',
-    'meta.description': 'ML & AI engineer a Modena. Computer vision e sistemi di intelligenza artificiale per fabbriche, logistica e sanità. Co-founder di Ardora AI.',
+    'meta.description': 'ML & AI engineer a Modena, dal marzo 2027 ad Abu Dhabi. Computer vision e sistemi di intelligenza artificiale per fabbriche, logistica e sanità. Co-founder di Ardora AI.',
 
     'skip': 'Vai al contenuto',
     'lang.label': 'Lingua',
@@ -21,8 +21,8 @@ window.I18N = {
     'now': 'oggi',
 
     'intro.h': 'Computer vision e AI per fabbriche, magazzini e sanità.',
-    'intro.lede': 'ML &amp; AI engineer a Modena. Porto i sistemi dal prototipo di ricerca a qualcosa che le persone usano ogni giorno, su una linea di produzione, in un magazzino o in un ufficio regolatorio.',
-    'intro.meta': 'Co-founder e CTO di <strong>Ardora AI</strong> · ML engineer in <strong>GoatAI</strong> · Docente di AI',
+    'intro.lede': 'ML &amp; AI engineer a Modena, dal marzo 2027 ad Abu Dhabi. Porto i sistemi dal prototipo di ricerca a qualcosa che le persone usano ogni giorno, su una linea di produzione, in un magazzino o in un ufficio regolatorio.',
+    'intro.meta': 'Co-founder e CTO di <strong>Ardora AI</strong> · ML engineer in <strong>GoatAI</strong>',
     'intro.cta1': 'Lavori principali',
     'intro.cta2': 'Contattami',
     'intro.alt': 'Ritratto di Brandon Willy Viglianisi',
@@ -110,8 +110,8 @@ window.I18N = {
     'exp.goatai.role': 'Machine learning engineer',
     'exp.goatai.p': 'Visione industriale per la ceramica, analisi del movimento in 3D per il fitness e software su misura per aziende manifatturiere.',
     'exp.lect.role': 'Docente di AI',
-    'exp.lect.org': 'Indipendente',
-    'exp.lect.p': 'Corsi di AI generativa applicata per circa 150 sviluppatori e manager.',
+    'exp.lect.org': 'Fondazione Democenter · Boolean',
+    'exp.lect.p': 'Corsi in presenza alla Fondazione Democenter e lezioni online dal vivo per Boolean su AI generativa e agentica applicata, per circa 150 sviluppatori e manager.',
     'exp.aimage.role': 'Assegnista di ricerca industriale',
     'exp.aimage.org': 'AImageLab · Università di Modena e Reggio Emilia',
     'exp.aimage.p': 'Ricerca applicata con Datalogic, E80 Group e Technogym.',
@@ -136,7 +136,7 @@ window.I18N = {
   de: {
     'html.lang': 'de',
     'meta.title': 'Brandon Willy Viglianisi — ML & AI Engineer',
-    'meta.description': 'ML & AI Engineer in Modena, Italien. Computer Vision und KI-Systeme für Fabriken, Logistik und Gesundheitswesen. Mitgründer von Ardora AI.',
+    'meta.description': 'ML & AI Engineer in Modena, Italien – ab März 2027 in Abu Dhabi. Computer Vision und KI-Systeme für Fabriken, Logistik und Gesundheitswesen. Mitgründer von Ardora AI.',
 
     'skip': 'Zum Inhalt springen',
     'lang.label': 'Sprache',
@@ -148,8 +148,8 @@ window.I18N = {
     'now': 'heute',
 
     'intro.h': 'Computer Vision und KI für Fabriken, Lager und Gesundheitswesen.',
-    'intro.lede': 'ML &amp; AI Engineer in Modena, Italien. Ich bringe Systeme vom Forschungsprototyp zu etwas, das Menschen täglich nutzen – an der Produktionslinie, im Lager oder in der Zulassungsabteilung.',
-    'intro.meta': 'Mitgründer &amp; CTO von <strong>Ardora AI</strong> · ML Engineer bei <strong>GoatAI</strong> · KI-Dozent',
+    'intro.lede': 'ML &amp; AI Engineer in Modena, Italien – ab März 2027 in Abu Dhabi. Ich bringe Systeme vom Forschungsprototyp zu etwas, das Menschen täglich nutzen – an der Produktionslinie, im Lager oder in der Zulassungsabteilung.',
+    'intro.meta': 'Mitgründer &amp; CTO von <strong>Ardora AI</strong> · ML Engineer bei <strong>GoatAI</strong>',
     'intro.cta1': 'Ausgewählte Arbeiten',
     'intro.cta2': 'Kontakt aufnehmen',
     'intro.alt': 'Porträt von Brandon Willy Viglianisi',
@@ -237,8 +237,8 @@ window.I18N = {
     'exp.goatai.role': 'Machine Learning Engineer',
     'exp.goatai.p': 'Industrielle Bildverarbeitung für Keramik, 3D-Bewegungsanalyse für Fitness und Kundensoftware für Hersteller.',
     'exp.lect.role': 'KI-Dozent',
-    'exp.lect.org': 'Selbstständig',
-    'exp.lect.p': 'Kurse zu angewandter generativer KI für rund 150 Entwickler und Führungskräfte.',
+    'exp.lect.org': 'Fondazione Democenter · Boolean',
+    'exp.lect.p': 'Präsenzkurse bei der Fondazione Democenter und Live-Onlinekurse bei Boolean zu angewandter generativer und agentischer KI, für rund 150 Entwickler und Führungskräfte.',
     'exp.aimage.role': 'Wissenschaftlicher Mitarbeiter (Industrieforschung)',
     'exp.aimage.org': 'AImageLab · Universität Modena und Reggio Emilia',
     'exp.aimage.p': 'Angewandte Forschung mit Datalogic, E80 Group und Technogym.',
@@ -263,7 +263,7 @@ window.I18N = {
   es: {
     'html.lang': 'es',
     'meta.title': 'Brandon Willy Viglianisi — ML & AI Engineer',
-    'meta.description': 'ML & AI engineer en Módena, Italia. Visión artificial y sistemas de IA para fábricas, logística y sanidad. Cofundador de Ardora AI.',
+    'meta.description': 'ML & AI engineer en Módena, Italia; desde marzo de 2027 en Abu Dabi. Visión artificial y sistemas de IA para fábricas, logística y sanidad. Cofundador de Ardora AI.',
 
     'skip': 'Ir al contenido',
     'lang.label': 'Idioma',
@@ -275,8 +275,8 @@ window.I18N = {
     'now': 'hoy',
 
     'intro.h': 'Visión artificial e IA para fábricas, almacenes y sanidad.',
-    'intro.lede': 'ML &amp; AI engineer en Módena, Italia. Llevo sistemas del prototipo de investigación a algo que la gente usa cada día, en una línea de producción, en un almacén o en un departamento regulatorio.',
-    'intro.meta': 'Cofundador y CTO de <strong>Ardora AI</strong> · ML engineer en <strong>GoatAI</strong> · Profesor de IA',
+    'intro.lede': 'ML &amp; AI engineer en Módena, Italia; desde marzo de 2027 en Abu Dabi. Llevo sistemas del prototipo de investigación a algo que la gente usa cada día, en una línea de producción, en un almacén o en un departamento regulatorio.',
+    'intro.meta': 'Cofundador y CTO de <strong>Ardora AI</strong> · ML engineer en <strong>GoatAI</strong>',
     'intro.cta1': 'Trabajos destacados',
     'intro.cta2': 'Contactar',
     'intro.alt': 'Retrato de Brandon Willy Viglianisi',
@@ -364,8 +364,8 @@ window.I18N = {
     'exp.goatai.role': 'Machine learning engineer',
     'exp.goatai.p': 'Visión industrial para cerámica, análisis de movimiento en 3D para fitness y software a medida para fabricantes.',
     'exp.lect.role': 'Profesor de IA',
-    'exp.lect.org': 'Independiente',
-    'exp.lect.p': 'Cursos de IA generativa aplicada para unos 150 desarrolladores y directivos.',
+    'exp.lect.org': 'Fondazione Democenter · Boolean',
+    'exp.lect.p': 'Cursos presenciales en la Fondazione Democenter y clases online en directo para Boolean sobre IA generativa y agéntica aplicada, para unos 150 desarrolladores y directivos.',
     'exp.aimage.role': 'Investigador industrial',
     'exp.aimage.org': 'AImageLab · Universidad de Módena y Reggio Emilia',
     'exp.aimage.p': 'Investigación aplicada con Datalogic, E80 Group y Technogym.',
