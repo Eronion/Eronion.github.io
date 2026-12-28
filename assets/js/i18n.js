@@ -21,7 +21,7 @@ window.I18N = {
     'now': 'oggi',
 
     'intro.h': 'Computer vision e AI per fabbriche, magazzini e sanità.',
-    'intro.lede': 'ML &amp; AI engineer a Modena, dal marzo 2027 ad Abu Dhabi. Porto i sistemi dal prototipo di ricerca a qualcosa che le persone usano ogni giorno, su una linea di produzione, in un magazzino o in un ufficio regolatorio.',
+    'intro.lede': 'ML &amp; AI engineer a Modena, dal marzo 2027 ad Abu Dhabi. Porto i sistemi dal prototipo di ricerca a qualcosa che le persone usano ogni giorno, su una linea di produzione o in un ufficio regolatorio.',
     'intro.meta': 'Co-founder e CTO di <strong>Ardora AI</strong> · ML engineer in <strong>GoatAI</strong>',
     'intro.cta1': 'Lavori principali',
     'intro.cta2': 'Contattami',
@@ -148,7 +148,7 @@ window.I18N = {
     'now': 'heute',
 
     'intro.h': 'Computer Vision und KI für Fabriken, Lager und Gesundheitswesen.',
-    'intro.lede': 'ML &amp; AI Engineer in Modena, Italien – ab März 2027 in Abu Dhabi. Ich bringe Systeme vom Forschungsprototyp zu etwas, das Menschen täglich nutzen – an der Produktionslinie, im Lager oder in der Zulassungsabteilung.',
+    'intro.lede': 'ML &amp; AI Engineer in Modena, Italien – ab März 2027 in Abu Dhabi. Ich bringe Systeme vom Forschungsprototyp zu etwas, das Menschen täglich nutzen – an der Produktionslinie oder in der Zulassungsabteilung.',
     'intro.meta': 'Mitgründer &amp; CTO von <strong>Ardora AI</strong> · ML Engineer bei <strong>GoatAI</strong>',
     'intro.cta1': 'Ausgewählte Arbeiten',
     'intro.cta2': 'Kontakt aufnehmen',
@@ -275,7 +275,7 @@ window.I18N = {
     'now': 'hoy',
 
     'intro.h': 'Visión artificial e IA para fábricas, almacenes y sanidad.',
-    'intro.lede': 'ML &amp; AI engineer en Módena, Italia; desde marzo de 2027 en Abu Dabi. Llevo sistemas del prototipo de investigación a algo que la gente usa cada día, en una línea de producción, en un almacén o en un departamento regulatorio.',
+    'intro.lede': 'ML &amp; AI engineer en Módena, Italia; desde marzo de 2027 en Abu Dabi. Llevo sistemas del prototipo de investigación a algo que la gente usa cada día, en una línea de producción o en un departamento regulatorio.',
     'intro.meta': 'Cofundador y CTO de <strong>Ardora AI</strong> · ML engineer en <strong>GoatAI</strong>',
     'intro.cta1': 'Trabajos destacados',
     'intro.cta2': 'Contactar',
